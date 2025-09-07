@@ -1,0 +1,16 @@
+{
+  "name": "rolldown-plugin-dts-issue-101",
+  "version": "1.0.0",
+  "main": "dist/index.mjs",
+  "scripts": {
+    "build": "rolldown -c rolldown.config.ts"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "rolldown": "1.0.0-beta.35",
+    "rolldown-plugin-dts": "^0.16.1",
+    "typescript": "^5.9.2"
+  }
+}
